@@ -26,9 +26,9 @@ The module containing all region-related logic is the [pallet-broker](https://gi
 
 Given that the Coretime chain does not have any kind of smart-contract support it is not possible to create a secondary market on the Coretime chain itself.
 For this reason we have to store all the secondary market logic on a separate parachain which supports contract deployment.
-Given that cross-chain NFT metadata transfer is still something that hasn't been resolved in the ecosystem we are implementing additional custom logic that will enable the transfer of regions acrross chains.
+Given that cross-chain NFT metadata transfer is still something that hasn't been resolved in the ecosystem we are implementing additional custom logic that will enable the transfer of regions across chains.
 
-An explanation of our solution for transferring the metadata of regions acrross chains can be found on the RegionX wiki: [Cross-Chain Regions](https://regionx.gitbook.io/wiki/advanced/cross-chain-regions).
+An explanation of our solution for transferring the metadata of regions across chains can be found on the RegionX wiki: [Cross-Chain Regions](https://regionx.gitbook.io/wiki/advanced/cross-chain-regions).
 
 ### 2.2 Coretime Marketplace
 
@@ -72,7 +72,7 @@ cargo build
 cargo test
 ```
 
-3. Build the contracts:
+4. Build the contracts:
 
 ```sh
 # To build the xc-regions contract:
@@ -101,7 +101,7 @@ cargo test --features e2e-tests
 Additionally, this repository contains e2e typescript tests that can be executed using the steps below:
 
 ```sh
-# in a separate terminal run a the astar-collator node from Coretime-Mock 
+# in a separate terminal run the astar-collator node from Coretime-Mock 
 cd Coretime-Mock/
 ./bin/astar-collator --dev
 ```
